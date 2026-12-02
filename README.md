@@ -38,7 +38,7 @@
 ### Languages and Tools:
 
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/android/android.png"></code>
-<img height="20" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+<img height="20" src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white">
 ![Python](http://img.shields.io/badge/-Python-%233776AB?style=flat-square&logo=python&logoColor=ffffff)
 ![Java](http://img.shields.io/badge/-Java-%23FF6F00?style=flat-square&logo=java&logoColor=ffffff)
 ![C++](http://img.shields.io/badge/-C++-%2300599C?style=flat-square&logo=c%2B%2B&logoColor=ffffff)
