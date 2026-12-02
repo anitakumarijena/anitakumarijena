@@ -38,8 +38,9 @@
 ### Languages and Tools:
 
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/android/android.png"></code>
-![Java](http://img.shields.io/badge/-Java-%23FF6F00?style=flat-square&logo=java&logoColor=ffffff)
+![SQL]_(https://img.shields.io/badge/-SQL-%23FF6F00?style=flat-square&logo=java&logoColor=ffffff)
 ![Python](http://img.shields.io/badge/-Python-%233776AB?style=flat-square&logo=python&logoColor=ffffff)
+![Java](http://img.shields.io/badge/-Java-%23FF6F00?style=flat-square&logo=java&logoColor=ffffff)
 ![C++](http://img.shields.io/badge/-C++-%2300599C?style=flat-square&logo=c%2B%2B&logoColor=ffffff)
 ![Jupyter Notebook](http://img.shields.io/badge/-Jupyter%20Notebook-%23F37626?style=flat-square&logo=jupyter&logoColor=ffffff)
 ![TensorFlow](http://img.shields.io/badge/-Tensorflow-%23FF6F00?style=flat-square&logo=tensorflow&logoColor=ffffff)
